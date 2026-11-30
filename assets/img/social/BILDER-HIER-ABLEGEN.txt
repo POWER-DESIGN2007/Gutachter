@@ -1,0 +1,10 @@
+Optionale Bilder für die Instagram-Ansicht auf der Startseite
+=============================================================
+
+Dateinamen: post-1.jpg bis post-9.jpg (quadratisch, z. B. 600 x 600 Pixel)
+
+Reihenfolge = Raster von links oben nach rechts unten.
+Fehlt ein Bild, wird automatisch eine Text-Kachel im SGS-Design angezeigt.
+
+Tipp: Screenshots/Vorschaubilder der eigenen Instagram-Beiträge von SGS verwenden
+(nur eigene Inhalte mit Erlaubnis des Inhabers).

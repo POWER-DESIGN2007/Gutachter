@@ -1,0 +1,12 @@
+Optionales Video für die TikTok-Ansicht auf der Startseite
+==========================================================
+
+Dateiname: sgs-video.mp4
+
+- Hochformat 9:16 (z. B. 720 x 1280), H.264, ohne Ton oder Ton optional
+- Möglichst klein halten (unter ca. 8 MB), Länge 10–30 Sekunden
+- Nur eigenes Video von SGS mit Erlaubnis des Inhabers
+
+Fehlt die Datei, zeigt das Handy automatisch eine animierte Vorschau
+mit SGS-Logo. Mit Video: startet stumm, sobald es sichtbar ist;
+Ton-Knopf oben rechts.

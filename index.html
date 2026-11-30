@@ -1,1516 +1,937 @@
 <!DOCTYPE html>
 <html lang="de">
-
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zertifizierter Kfz-Gutachter Koblenz | Unfallgutachten vor Ort – SGS</title>
+    <meta name="description" content="Geprüfter und zertifizierter Kfz-Sachverständiger in Koblenz: unabhängige Unfallgutachten direkt vor Ort. Bei unverschuldetem Unfall für Sie kostenfrei. Seit 1998 in der Kfz-Branche. Tel. 0176 40388511">
+    <meta name="keywords" content="Kfz-Gutachter Koblenz, Kfz-Sachverständiger Koblenz, Unfallgutachten Koblenz, zertifizierter Kfz-Gutachter, Gutachter Unfall Koblenz, Unfallgutachter vor Ort, SGS Gutachter">
+    <meta name="author" content="SGS Kfz-Sachverständiger Koblenz">
+    <meta name="theme-color" content="#08090a">
+    <link rel="canonical" href="https://www.sgs-gutachter-koblenz.de/">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Vorschau beim Teilen (WhatsApp, Facebook, …) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="SGS Kfz-Sachverständiger Koblenz">
+    <meta property="og:title" content="Zertifizierter Kfz-Gutachter in Koblenz – SGS Oktay Sengülsen">
+    <meta property="og:description" content="Unabhängige Unfallgutachten direkt vor Ort. Bei unverschuldetem Unfall für Sie kostenfrei.">
+    <meta property="og:url" content="https://www.sgs-gutachter-koblenz.de/">
+    <meta property="og:image" content="https://www.sgs-gutachter-koblenz.de/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <meta name="description" content="SGS Kfz-Sachverständiger in Koblenz – Unfallgutachten, Fahrzeugbewertung und persönliche Beratung.">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-    <title>SGS Gutachter Koblenz</title>
+    <link rel="preload" href="assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+    <link rel="preload" href="assets/fonts/inter-bold.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+        document.documentElement.classList.add('js');
+        /* Intro nur beim Betreten von außen – ohne Cookies oder Speicher */
+        try {
+            var fromHere = document.referrer && new URL(document.referrer).host === location.host;
+            if (!fromHere && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.documentElement.classList.add('intro');
+            }
+        } catch (e) { /* kein Intro */ }
+    </script>
 
-    <style>
-         :root {
-            --rot: #9c3842;
-            --rot-dunkel: #72272e;
-            --rot-hell: #e98089;
-            --schwarz: #090b0e;
-            --dunkel: #121519;
-            --text: #20242a;
-            --grau: #69717b;
-            --hellgrau: #f4f5f6;
-            --weiss: #ffffff;
-            --schatten: 0 24px 70px rgba(0, 0, 0, 0.25);
-        }
-        
-        * {
-            box-sizing: border-box;
-        }
-        
-        html {
-            scroll-behavior: smooth;
-        }
-        
-        body {
-            margin: 0;
-            min-width: 320px;
-            overflow-x: hidden;
-            font-family: Arial, Helvetica, sans-serif;
-            color: var(--text);
-            background: var(--weiss);
-        }
-        
-        body.popup-offen {
-            overflow: hidden;
-        }
-        
-        button {
-            font: inherit;
-            cursor: pointer;
-        }
-        /* =====================================
-           WILLKOMMENSANZEIGE
-        ===================================== */
-        
-        .intro {
-            position: fixed;
-            inset: 0;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--weiss);
-            background: var(--schwarz);
-            animation: introAusblenden 0.7s ease 1.7s forwards, introEntfernen 0s linear 2.4s forwards;
-        }
-        
-        .intro-inhalt {
-            padding: 25px;
-            text-align: center;
-            animation: introInhalt 0.7s ease;
-        }
-        
-        .intro-logo {
-            width: 82px;
-            height: 82px;
-            margin: 0 auto 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 2px solid rgba(255, 255, 255, 0.4);
-            border-radius: 50%;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
-        
-        .intro h2 {
-            margin: 0;
-            font-size: clamp(2rem, 6vw, 2.8rem);
-        }
-        
-        .intro p {
-            margin: 10px 0 0;
-            color: #bbc0c7;
-        }
-        
-        @keyframes introInhalt {
-            from {
-                opacity: 0;
-                transform: translateY(18px);
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "SGS Kfz-Sachverständiger Koblenz",
+        "alternateName": "SGS Gutachter Koblenz",
+        "description": "Geprüfter und zertifizierter Kfz-Sachverständiger in Koblenz für unabhängige Unfallgutachten vor Ort.",
+        "url": "https://www.sgs-gutachter-koblenz.de/",
+        "logo": "https://www.sgs-gutachter-koblenz.de/assets/img/logo-sgs.png",
+        "image": "https://www.sgs-gutachter-koblenz.de/assets/img/og-image.jpg",
+        "foundingDate": "2025",
+        "founder": { "@type": "Person", "name": "Oktay Sengülsen", "jobTitle": "Geprüfter und zertifizierter Kfz-Sachverständiger" },
+        "telephone": "+49 176 40388511",
+        "email": "info@sgs-gutachter.de",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Josef-Cornelius-Str. 1",
+            "postalCode": "56070",
+            "addressLocality": "Koblenz",
+            "addressRegion": "Rheinland-Pfalz",
+            "addressCountry": "DE"
+        },
+        "areaServed": { "@type": "City", "name": "Koblenz" },
+        "sameAs": [
+            "https://www.instagram.com/sgs_kfz_gutachter",
+            "https://www.tiktok.com/@sgs.gutachter.koblenz"
+        ],
+        "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59" }
+        ],
+        "makesOffer": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Unfallgutachten" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Schadensabwicklung" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fahrzeugbewertung" } }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Wer bezahlt den Kfz-Gutachter?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bei einem unverschuldeten Unfall übernimmt die Versicherung des Unfallverursachers die Gebühren des Gutachters – für Sie ist das Gutachten in der Regel kostenfrei. Bei sehr kleinen Schäden (Bagatellschäden) kann das abweichen."
             }
-            to {
-                opacity: 1;
-                transform: translateY(0);
+        },
+        {
+            "@type": "Question",
+            "name": "Muss ich den Gutachter der gegnerischen Versicherung akzeptieren?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nein. Wenn Sie unverschuldet in einen Unfall geraten sind, dürfen Sie Ihren Kfz-Gutachter selbst wählen und müssen nicht den Gutachter der gegnerischen Versicherung akzeptieren."
             }
-        }
-        
-        @keyframes introAusblenden {
-            to {
-                opacity: 0;
-                visibility: hidden;
+        },
+        {
+            "@type": "Question",
+            "name": "Kommen Sie zur Begutachtung zu mir?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Die Begutachtung erfolgt direkt bei Ihnen vor Ort – auch wenn Ihr Fahrzeug nicht mehr fahrbereit ist."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Was passiert, wenn ein Schaden nicht sichtbar ist?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bei Bedarf werden Fahrzeugteile in einer Partnerwerkstatt demontiert. So wird kein verdeckter Schaden übersehen und alles fließt in das Gutachten ein."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Helfen Sie auch bei der Abwicklung mit der Versicherung?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Für eine reibungslose Abwicklung arbeitet SGS eng mit volldigitalisierten, spezialisierten Rechtsanwaltskanzleien zusammen. Auf Wunsch wird Ihnen auch eine zuverlässige Fachwerkstatt für die Instandsetzung vermittelt."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Was ist ein Bagatellschaden?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ein Bagatellschaden ist ein sehr geringer Schaden, bei dem ein Gutachten im Verhältnis zu teuer wäre. In solchen Fällen übernimmt die Versicherung die Gutachterkosten unter Umständen nicht. Ein kurzer Anruf klärt, was in Ihrem Fall sinnvoll ist."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wie erreiche ich Sie am schnellsten?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Am schnellsten telefonisch unter 0176 40388511 – rund um die Uhr, von Montag bis Sonntag. Alternativ per E-Mail an info@sgs-gutachter.de."
             }
         }
-        
-        @keyframes introEntfernen {
-            to {
-                display: none;
-                pointer-events: none;
-            }
-        }
-        /* =====================================
-           NAVIGATION
-        ===================================== */
-        
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            z-index: 1000;
-            width: 100%;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            background: rgba(13, 16, 20, 0.94);
-            backdrop-filter: blur(14px);
-        }
-        
-        .navigation {
-            position: relative;
-            width: min(1160px, calc(100% - 40px));
-            min-height: 76px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-        }
-        
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            border: 0;
-            padding: 0;
-            color: var(--weiss);
-            background: transparent;
-            text-align: left;
-        }
-        
-        .logo-symbol {
-            width: 44px;
-            height: 44px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            border-radius: 12px;
-            color: var(--weiss);
-            background: var(--rot);
-            font-size: 0.78rem;
-            font-weight: 800;
-            letter-spacing: 1px;
-        }
-        
-        .logo-text {
-            color: var(--weiss);
-        }
-        
-        .logo-text strong {
-            display: block;
-            color: var(--weiss);
-            font-size: 0.98rem;
-            font-weight: 700;
-        }
-        
-        .logo-text small {
-            display: block;
-            margin-top: 3px;
-            color: #bdc2c9;
-            font-size: 0.72rem;
-        }
-        
-        nav {
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        
-        nav button {
-            min-height: 42px;
-            padding: 0 12px;
-            border: 0;
-            border-radius: 9px;
-            color: #e7e9ec;
-            background: transparent;
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-        
-        nav button:hover,
-        nav button:focus-visible {
-            color: var(--weiss);
-            background: rgba(255, 255, 255, 0.1);
-            outline: none;
-        }
-        
-        .menue-button {
-            display: none;
-            width: 44px;
-            height: 44px;
-            align-items: center;
-            justify-content: center;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: 11px;
-            color: var(--weiss);
-            background: rgba(255, 255, 255, 0.08);
-            font-size: 1.4rem;
-        }
-        /* =====================================
-           STARTBEREICH
-        ===================================== */
-        
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            color: var(--weiss);
-            background: linear-gradient( 90deg, rgba(7, 9, 12, 0.98) 0%, rgba(7, 9, 12, 0.91) 38%, rgba(7, 9, 12, 0.55) 67%, rgba(7, 9, 12, 0.18) 100%), url("Hintergrund.jpeg") center / cover no-repeat;
-        }
-        
-        .hero-inhalt {
-            position: relative;
-            z-index: 2;
-            width: min(1160px, calc(100% - 40px));
-            margin: 0 auto;
-            padding: 140px 0 85px;
-        }
-        
-        .standort-hinweis {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 9px 14px;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.07);
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.8px;
-            text-transform: uppercase;
-        }
-        
-        .standort-punkt {
-            width: 9px;
-            height: 9px;
-            display: inline-block;
-            border-radius: 50%;
-            background: var(--rot-hell);
-        }
-        
-        .hero h1 {
-            max-width: 850px;
-            margin: 27px 0 12px;
-            color: var(--weiss);
-            font-size: clamp(3.1rem, 7vw, 6rem);
-            line-height: 0.98;
-            letter-spacing: -4px;
-        }
-        
-        .hero h1 span {
-            color: #cbd0d6;
-        }
-        
-        .hero h2 {
-            margin: 0 0 20px;
-            color: var(--rot-hell);
-            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
-        }
-        
-        .hero-beschreibung {
-            max-width: 640px;
-            margin: 0;
-            color: #d6d9de;
-            font-size: 1.08rem;
-            line-height: 1.7;
-        }
-        
-        .hero-buttons {
-            width: fit-content;
-            display: flex;
-            flex-direction: column;
-            align-items: stretch;
-            gap: 12px;
-            margin-top: 34px;
-        }
-        
-        .button {
-            min-height: 52px;
-            padding: 0 21px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            border: 1px solid transparent;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 700;
-            transition: transform 0.2s ease, background 0.2s ease;
-        }
-        
-        .button:hover {
-            transform: translateY(-2px);
-        }
-        
-        .button-rot {
-            color: var(--weiss);
-            background: var(--rot);
-        }
-        
-        .button-rot:hover {
-            background: var(--rot-dunkel);
-        }
-        
-        .button-transparent {
-            color: var(--weiss);
-            border-color: rgba(255, 255, 255, 0.3);
-            background: rgba(255, 255, 255, 0.08);
-        }
-        
-        .button-transparent:hover {
-            background: rgba(255, 255, 255, 0.16);
-        }
-        
-        .vorteile {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px 26px;
-            margin-top: 40px;
-            color: #e3e6e9;
-            font-size: 0.9rem;
-        }
-        
-        .vorteile>span {
-            display: inline-flex;
-            align-items: center;
-            gap: 9px;
-        }
-        
-        .haken {
-            width: 18px;
-            height: 18px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            color: var(--schwarz);
-            background: var(--rot-hell);
-            font-size: 0.7rem;
-            font-weight: 900;
-        }
-        /* =====================================
-           LEISTUNGEN
-        ===================================== */
-        
-        .leistungen {
-            padding: 90px 20px;
-            background: var(--hellgrau);
-        }
-        
-        .bereich-inhalt {
-            width: min(1160px, 100%);
-            margin: 0 auto;
-        }
-        
-        .kleine-ueberschrift {
-            margin: 0 0 10px;
-            color: var(--rot);
-            font-size: 0.8rem;
-            font-weight: 800;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-        
-        .grosse-ueberschrift {
-            max-width: 750px;
-            margin: 0;
-            font-size: clamp(2rem, 4vw, 3.2rem);
-            line-height: 1.1;
-            letter-spacing: -1.5px;
-        }
-        
-        .karten {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-            margin-top: 40px;
-        }
-        
-        .karte {
-            padding: 30px;
-            border: 1px solid rgba(18, 20, 23, 0.09);
-            border-radius: 22px;
-            background: var(--weiss);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
-        }
-        
-        .karte:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.09);
-        }
-        
-        .karten-symbol {
-            width: 52px;
-            height: 52px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 15px;
-            color: var(--weiss);
-            background: var(--rot);
-            font-size: 1.3rem;
-            font-weight: 700;
-        }
-        
-        .karte h3 {
-            margin: 21px 0 10px;
-            font-size: 1.2rem;
-        }
-        
-        .karte p {
-            margin: 0;
-            color: var(--grau);
-            line-height: 1.65;
-        }
-        /* =====================================
-           KONTAKTBEREICH
-        ===================================== */
-        
-        .kontakt-bereich {
-            padding: 75px 20px;
-            color: var(--weiss);
-            background: var(--dunkel);
-        }
-        
-        .kontakt-inhalt {
-            width: min(1160px, 100%);
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 35px;
-        }
-        
-        .kontakt-text {
-            max-width: 640px;
-        }
-        
-        .kontakt-inhalt h2 {
-            margin: 0 0 10px;
-            font-size: clamp(1.9rem, 4vw, 3rem);
-            letter-spacing: -1.4px;
-        }
-        
-        .kontakt-inhalt p {
-            margin: 0;
-            color: #b9bec6;
-            line-height: 1.6;
-        }
-        
-        .kontakt-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            flex-shrink: 0;
-        }
-        /* =====================================
-           FOOTER
-        ===================================== */
-        
-        footer {
-            padding: 25px 20px;
-            color: #979ea7;
-            background: var(--schwarz);
-            font-size: 0.85rem;
-        }
-        
-        .footer-inhalt {
-            width: min(1160px, 100%);
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-        
-        .footer-links {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .footer-links button {
-            padding: 3px;
-            border: 0;
-            color: #c9cdd2;
-            background: transparent;
-        }
-        
-        .footer-links button:hover {
-            color: var(--weiss);
-        }
-        /* =====================================
-           POP-UPS
-        ===================================== */
-        
-        .popup-hintergrund {
-            position: fixed;
-            inset: 0;
-            z-index: 3000;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            background: rgba(3, 5, 7, 0.82);
-            backdrop-filter: blur(8px);
-        }
-        
-        .popup-hintergrund.offen {
-            display: flex;
-        }
-        
-        .popup {
-            position: relative;
-            width: min(620px, 100%);
-            max-height: 82vh;
-            overflow-y: auto;
-            padding: 32px;
-            border-radius: 22px;
-            background: var(--weiss);
-            box-shadow: var(--schatten);
-        }
-        
-        .popup-breit {
-            width: min(780px, 100%);
-        }
-        
-        .popup h2 {
-            margin: 0 55px 22px 0;
-            font-size: 1.8rem;
-        }
-        
-        .popup h3 {
-            margin: 27px 0 8px;
-            font-size: 1.05rem;
-        }
-        
-        .popup p {
-            margin: 0 0 12px;
-            color: #4f5660;
-            line-height: 1.65;
-        }
-        
-        .popup-schliessen {
-            position: absolute;
-            top: 18px;
-            right: 18px;
-            width: 42px;
-            height: 42px;
-            border: 0;
-            border-radius: 50%;
-            color: var(--text);
-            background: var(--hellgrau);
-            font-size: 1.3rem;
-        }
-        
-        .popup-schliessen:hover {
-            background: #e5e7e9;
-        }
-        
-        .info-liste {
-            display: grid;
-            gap: 12px;
-        }
-        
-        .info-zeile {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            padding: 16px;
-            border-radius: 13px;
-            background: var(--hellgrau);
-        }
-        
-        .info-symbol {
-            width: 38px;
-            height: 38px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            border-radius: 11px;
-            color: var(--weiss);
-            background: var(--rot);
-        }
-        
-        .info-zeile small {
-            display: block;
-            margin-bottom: 4px;
-            color: var(--grau);
-        }
-        
-        .kontakt-link {
-            padding: 0;
-            border: 0;
-            color: var(--text);
-            background: transparent;
-            font-weight: 700;
-            text-align: left;
-        }
-        
-        .kontakt-link:hover {
-            color: var(--rot);
-            text-decoration: underline;
-        }
-        
-        .social-media {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
-        }
-        
-        .social-link {
-            min-height: 52px;
-            border: 0;
-            border-radius: 12px;
-            color: var(--weiss);
-            background: var(--dunkel);
-            font-weight: 700;
-        }
-        
-        .social-link:hover {
-            background: var(--rot);
-        }
-        
-        .oeffnungszeiten {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        
-        .oeffnungszeiten td {
-            padding: 13px 6px;
-            border-bottom: 1px solid rgba(18, 20, 23, 0.1);
-        }
-        
-        .oeffnungszeiten td:last-child {
-            text-align: right;
-            font-weight: 700;
-        }
-        /* =====================================
-           TABLET
-        ===================================== */
-        
-        @media (max-width: 980px) {
-            .menue-button {
-                display: flex;
-            }
-            nav {
-                position: absolute;
-                top: calc(100% + 10px);
-                right: 0;
-                left: 0;
-                display: none;
-                flex-direction: column;
-                align-items: stretch;
-                gap: 4px;
-                padding: 12px;
-                border: 1px solid rgba(255, 255, 255, 0.12);
-                border-radius: 16px;
-                background: rgba(13, 16, 20, 0.99);
-                box-shadow: var(--schatten);
-            }
-            nav.offen {
-                display: flex;
-            }
-            nav button {
-                width: 100%;
-                min-height: 46px;
-                padding: 0 14px;
-                text-align: left;
-            }
-            .karten {
-                grid-template-columns: 1fr;
-            }
-            .kontakt-inhalt {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-        }
-        /* =====================================
-           SMARTPHONE
-        ===================================== */
-        
-        @media (max-width: 600px) {
-            .navigation {
-                width: calc(100% - 28px);
-                min-height: 70px;
-            }
-            .logo {
-                gap: 9px;
-            }
-            .logo-symbol {
-                width: 40px;
-                height: 40px;
-                border-radius: 10px;
-            }
-            .logo-text strong {
-                font-size: 0.9rem;
-            }
-            .logo-text small {
-                font-size: 0.65rem;
-            }
-            .menue-button {
-                width: 42px;
-                height: 42px;
-            }
-            nav {
-                top: calc(100% + 8px);
-            }
-            .hero {
-                min-height: 100svh;
-                background-position: 65% center;
-            }
-            .hero::before {
-                content: "";
-                position: absolute;
-                inset: 0;
-                background: rgba(5, 7, 9, 0.28);
-            }
-            .hero-inhalt {
-                width: calc(100% - 28px);
-                padding: 115px 0 60px;
-            }
-            .standort-hinweis {
-                padding: 8px 11px;
-                font-size: 0.64rem;
-                letter-spacing: 0.4px;
-            }
-            .hero h1 {
-                margin-top: 21px;
-                font-size: clamp(2.65rem, 14vw, 4.1rem);
-                line-height: 1;
-                letter-spacing: -2px;
-            }
-            .hero h2 {
-                font-size: 1.22rem;
-            }
-            .hero-beschreibung {
-                font-size: 0.98rem;
-                line-height: 1.6;
-            }
-            .hero-buttons {
-                width: 100%;
-                margin-top: 28px;
-            }
-            .button {
-                width: 100%;
-            }
-            .vorteile {
-                flex-direction: column;
-                gap: 12px;
-                margin-top: 30px;
-            }
-            .leistungen {
-                padding: 65px 14px;
-            }
-            .karten {
-                margin-top: 30px;
-            }
-            .karte {
-                padding: 24px;
-            }
-            .kontakt-bereich {
-                padding: 60px 14px;
-            }
-            .kontakt-buttons {
-                width: 100%;
-                flex-direction: column;
-            }
-            footer {
-                padding: 25px 14px;
-            }
-            .footer-inhalt {
-                flex-direction: column;
-                justify-content: center;
-                text-align: center;
-            }
-            .popup-hintergrund {
-                padding: 10px;
-            }
-            .popup {
-                width: 100%;
-                max-height: 88vh;
-                padding: 25px 19px;
-                border-radius: 18px;
-            }
-            .popup h2 {
-                font-size: 1.55rem;
-            }
-            .social-media {
-                grid-template-columns: 1fr;
-            }
-            .oeffnungszeiten td {
-                font-size: 0.9rem;
-            }
-        }
-        
-        @media (max-width: 380px) {
-            .logo-text small {
-                display: none;
-            }
-            .hero h1 {
-                font-size: 2.6rem;
-            }
-        }
-        
-        @media (prefers-reduced-motion: reduce) {
-            .intro {
-                animation: introAusblenden 0.1s linear 1.5s forwards, introEntfernen 0s linear 1.6s forwards;
-            }
-        }
-    </style>
+    ]
+}
+    </script>
 </head>
-
 <body>
-
-    <!-- WILLKOMMENSANZEIGE -->
-
-    <div class="intro" id="intro">
-        <div class="intro-inhalt">
-            <div class="intro-logo">SGS</div>
-            <h2>Willkommen</h2>
-            <p>SGS Gutachter Koblenz</p>
-        </div>
+    <div class="preloader" aria-hidden="true">
+        <svg class="preloader__hex" viewBox="0 0 120 104" focusable="false">
+            <path d="M31 3 H89 L117 52 L89 101 H31 L3 52 Z" pathLength="1"/>
+        </svg>
+        <img class="preloader__logo" src="assets/img/logo-sgs.png" alt="" width="900" height="317">
     </div>
+    <div class="grain" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-    <!-- NAVIGATION -->
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header" data-header>
+        <div class="container header-bar">
+            <a href="index.html" class="brand" aria-label="SGS Kfz-Sachverständiger Oktay Sengülsen – zur Startseite">
+                <img src="assets/img/logo-sgs.png" alt="SGS Kfz-Sachverständiger Oktay Sengülsen" width="900" height="317">
+            </a>
 
-    <header>
-        <div class="navigation">
-
-            <button type="button" class="logo" id="logoButton" aria-label="Zur Startseite">
-
-                <span class="logo-symbol">SGS</span>
-
-                <span class="logo-text">
-                    <strong>Gutachter Koblenz</strong>
-                    <small>Kfz-Sachverständiger</small>
-                </span>
-            </button>
-
-            <button class="menue-button" id="menueButton" type="button" aria-label="Menü öffnen" aria-expanded="false">
-
-                <span id="menueSymbol">☰</span>
-            </button>
-
-            <nav id="navigation" aria-label="Hauptnavigation">
-
-                <button type="button" data-popup="ueberUnsPopup">
-                    Über uns
-                </button>
-
-                <button type="button" data-popup="kontaktPopup">
-                    Kontakt
-                </button>
-
-                <button type="button" data-popup="oeffnungszeitenPopup">
-                    Öffnungszeiten
-                </button>
-
-                <button type="button" data-popup="impressumPopup">
-                    Impressum
-                </button>
-
-                <button type="button" data-popup="datenschutzPopup">
-                    Datenschutz
-                </button>
-
+            <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="#leistungen">Leistungen</a></li>
+                    <li><a href="#videos">Videos</a></li>
+                    <li><a href="#ablauf">Ablauf</a></li>
+                    <li><a href="#ueber-mich">Über mich</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+                <a class="btn btn--primary btn--lg site-nav__cta" href="tel:+4917640388511">0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
             </nav>
 
+            <div class="header-actions">
+                <a class="btn btn--primary header-cta" href="tel:+4917640388511" aria-label="Jetzt anrufen: 0176 40388511">0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen" data-label-open="Menü öffnen" data-label-close="Menü schließen">
+                    <span></span><span></span>
+                </button>
+            </div>
         </div>
+        <span class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></span>
     </header>
 
-    <main>
+    <main id="main">
 
-        <!-- STARTBEREICH -->
-
+        <!-- ===================== HERO ===================== -->
         <section class="hero" id="start">
-            <div class="hero-inhalt">
+            <div class="hero__glow" aria-hidden="true"></div>
+            <div class="hero__hexgrid" aria-hidden="true"></div>
+            <div class="hero__spot" aria-hidden="true"></div>
+            <svg class="hero__decor" viewBox="0 0 500 400" aria-hidden="true" focusable="false">
+                <defs>
+                    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#e6e7e9"/>
+                        <stop offset="0.45" stop-color="#6f7073"/>
+                        <stop offset="1" stop-color="#c8c9cb"/>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path class="hex-base" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" stroke-width="1.2"/>
+                    <path class="hex-line" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" pathLength="1" stroke-width="1.4" stroke-opacity="0.6"/>
+                </g>
+                <g transform="translate(250 200) scale(0.78) translate(-250 -200)">
+                    <path class="hex-base" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" stroke-width="0.8"/>
+                    <path class="hex-line hex-line--2" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" pathLength="1" stroke-width="0.9" stroke-opacity="0.46"/>
+                </g>
+                <g transform="translate(250 200) scale(0.56) translate(-250 -200)">
+                    <path class="hex-base" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" stroke-width="0.6"/>
+                    <path class="hex-line hex-line--3" d="M110 4 L390 4 L496 200 L390 396 L110 396 L4 200 Z" pathLength="1" stroke-width="0.8" stroke-opacity="0.32"/>
+                </g>
+            </svg>
 
-                <div class="standort-hinweis">
-                    <span class="standort-punkt"></span> Ihr Ansprechpartner in Koblenz
-                </div>
-
-                <h1>
-                    Oktay <span>Sengülsen</span>
-                </h1>
-
-                <h2>Kfz-Sachverständiger</h2>
-
-                <p class="hero-beschreibung">
-                    Kompetente Unterstützung rund um Unfallgutachten und Fahrzeugbewertungen. Persönlich erreichbar, zuverlässig und unkompliziert.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <button type="button" class="button button-rot" data-popup="kontaktPopup">
-
-                        Kontakt aufnehmen
-                    </button>
-
-                    <button type="button" class="button button-transparent" id="standortButton">
-
-                        Standort anzeigen
-                    </button>
-
-                </div>
-
-                <div class="vorteile">
-
-                    <span>
-                        <span class="haken">✓</span> Persönliche Beratung
-                    </span>
-
-                    <span>
-                        <span class="haken">✓</span> Schnelle Erreichbarkeit
-                    </span>
-
-                    <span>
-                        <span class="haken">✓</span> Standort Koblenz
-                    </span>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- LEISTUNGEN -->
-
-        <section class="leistungen">
-            <div class="bereich-inhalt">
-
-                <p class="kleine-ueberschrift">
-                    Unsere Leistungen
-                </p>
-
-                <h2 class="grosse-ueberschrift">
-                    Klare Unterstützung, wenn es darauf ankommt.
-                </h2>
-
-                <div class="karten">
-
-                    <article class="karte">
-                        <div class="karten-symbol">!</div>
-
-                        <h3>Unfallgutachten</h3>
-
-                        <p>
-                            Professionelle Begutachtung Ihres Fahrzeugs nach einem Unfall und verständliche persönliche Beratung.
-                        </p>
-                    </article>
-
-                    <article class="karte">
-                        <div class="karten-symbol">⌕</div>
-
-                        <h3>Fahrzeugbewertung</h3>
-
-                        <p>
-                            Nachvollziehbare Bewertung des Fahrzeugzustands als fundierte Grundlage für Ihre nächsten Schritte.
-                        </p>
-                    </article>
-
-                    <article class="karte">
-                        <div class="karten-symbol">✉</div>
-
-                        <h3>Direkter Kontakt</h3>
-
-                        <p>
-                            Persönliche Erreichbarkeit per Telefon oder E-Mail, ohne unnötige Umwege.
-                        </p>
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- KONTAKTBEREICH -->
-
-        <section class="kontakt-bereich">
-            <div class="kontakt-inhalt">
-
-                <div class="kontakt-text">
-                    <h2>Sie benötigen einen Gutachter?</h2>
-
-                    <p>
-                        Öffnen Sie die Kontaktdaten oder schreiben Sie direkt eine E-Mail.
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <p class="eyebrow" data-reveal>Unabhängig · Zertifiziert · Vor Ort</p>
+                    <h1 class="title title--xl word-split" data-split>
+                        Ihr zertifizierter <span class="nowrap">Kfz-Sachverständiger</span> für Unfallgutachten <span class="accent">in Koblenz.</span>
+                    </h1>
+                    <p class="lead" data-reveal style="--delay: .16s">
+                        Ein Unfall ist ärgerlich genug – bei der Schadensabwicklung sollten Sie nichts dem Zufall überlassen. Oktay Sengülsen begutachtet Ihr Fahrzeug direkt bei Ihnen vor Ort und sorgt für Ihren optimalen Schadenersatz. Bei einem unverschuldeten Unfall ist der Service für Sie kostenfrei.
                     </p>
+                    <div class="hero__ctas" data-reveal style="--delay: .24s">
+                        <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen<span class="btn__arrow" aria-hidden="true"></span></a>
+                        <a class="btn btn--outline btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Jetzt unverbindlich anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                    </div>
+                    <ul class="trust" data-reveal style="--delay: .32s">
+                        <li>Seit 1998 in der Kfz-Branche</li>
+                        <li>Geprüft &amp; zertifiziert</li>
+                        <li>Begutachtung vor Ort</li>
+                        <li>Kostenfrei bei unverschuldetem Unfall</li>
+                    </ul>
+                    <div class="social-row" data-reveal style="--delay: .4s">
+                        <span class="social-row__label">Aktuelle Videos auf</span>
+                        <a class="social-chip" href="https://www.instagram.com/sgs_kfz_gutachter" target="_blank" rel="noopener noreferrer"><span class="play-dot" aria-hidden="true"></span>Instagram</a>
+                        <a class="social-chip" href="https://www.tiktok.com/@sgs.gutachter.koblenz" target="_blank" rel="noopener noreferrer"><span class="play-dot" aria-hidden="true"></span>TikTok</a>
+                    </div>
                 </div>
 
-                <div class="kontakt-buttons">
-
-                    <button type="button" class="button button-rot" data-popup="kontaktPopup">
-
-                        Kontaktdaten anzeigen
-                    </button>
-
-                    <button type="button" class="button button-transparent" id="emailButton">
-
-                        E-Mail schreiben
-                    </button>
-
+                <div class="hero__visual" data-reveal style="--delay: .2s">
+                    <div class="hex-frame hex-frame--wide" data-media>
+                        <div class="hex-frame__edge" aria-hidden="true"></div>
+                        <div class="hex-frame__inner">
+                            <img src="assets/img/hero.jpg" alt="Oktay Sengülsen, Ihr Kfz-Sachverständiger in Koblenz" width="1200" height="1044" fetchpriority="high">
+                            <div class="hex-frame__sheen" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <div class="hours-card">
+                        <p class="hours-card__title live" data-live><span class="live__dot" aria-hidden="true"></span><span data-live-text>Erreichbarkeit</span></p>
+                        <dl>
+                            <div><dt>Mo – So</dt><dd>Rund um die Uhr</dd></div>
+                        </dl>
+                    </div>
                 </div>
-
             </div>
         </section>
 
+        <!-- ===================== LAUFBAND ===================== -->
+        <section class="marquee" aria-label="Unsere Stärken">
+            <div class="marquee__track" style="--marquee-duration: 45s">
+                    <ul class="marquee__row">
+                        <li class="marquee__outline">Unfallgutachten<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Begutachtung vor Ort<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__outline">Geprüft &amp; zertifiziert<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Kostenfrei bei unverschuldetem Unfall<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__outline">Seit 1998 in der Kfz-Branche<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Koblenz<span class="marquee__hex" aria-hidden="true"></span></li>
+                    </ul>
+                    <ul class="marquee__row" aria-hidden="true">
+                        <li class="marquee__outline">Unfallgutachten<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Begutachtung vor Ort<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__outline">Geprüft &amp; zertifiziert<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Kostenfrei bei unverschuldetem Unfall<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__outline">Seit 1998 in der Kfz-Branche<span class="marquee__hex" aria-hidden="true"></span></li>
+                        <li class="marquee__solid">Koblenz<span class="marquee__hex" aria-hidden="true"></span></li>
+                    </ul>
+            </div>
+        </section>
+
+        <!-- ===================== KOSTEN & ERFAHRUNG ===================== -->
+        <section class="section bg-dark costs" id="kosten" data-costs>
+            <div class="costs__glow" aria-hidden="true"></div>
+            <div class="container costs__grid">
+                <div class="costs__main">
+                    <p class="eyebrow">Ihre Kosten</p>
+                    <p class="zero" aria-label="0 Euro">
+                        <span class="zero__window" aria-hidden="true"><span class="zero__strip"><span>9</span><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></span></span><span class="zero__currency" aria-hidden="true">€</span>
+                    </p>
+                    <span class="zero__line" aria-hidden="true"></span>
+                    <p class="costs__label">zahlen Sie für das Gutachten bei einem unverschuldeten Unfall.*</p>
+                    <p class="small-note costs__note">* Die Gebühren übernimmt die Versicherung des Unfallverursachers. Bei sehr kleinen Schäden (Bagatellschäden) kann das abweichen. Allgemeine Information, keine Rechtsberatung.</p>
+                    <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt unverbindlich anrufen<span class="btn__arrow" aria-hidden="true"></span></a>
+                </div>
+
+                <div class="costs__tiles">
+                    <div class="stat stat--big" data-reveal>
+                        <span class="stat__value"><span class="stat__number" data-count-since="1998">28</span><span class="stat__suffix">Jahre</span></span>
+                        <span class="stat__label">Erfahrung in der Kfz-Branche</span>
+                    </div>
+                    <div class="stat" data-reveal style="--delay: .12s">
+                        <span class="stat__hex" aria-hidden="true"></span>
+                        <span class="stat__text">Vor Ort</span>
+                        <span class="stat__label">Begutachtung direkt bei Ihnen</span>
+                    </div>
+                    <div class="stat" data-reveal style="--delay: .24s">
+                        <span class="stat__hex" aria-hidden="true"></span>
+                        <span class="stat__text">Zertifiziert</span>
+                        <span class="stat__label">Geprüfter Kfz-Sachverständiger</span>
+                    </div>
+                    <div class="stat" data-reveal style="--delay: .36s">
+                        <span class="stat__hex" aria-hidden="true"></span>
+                        <span class="stat__text">Unabhängig</span>
+                        <span class="stat__label">Gutachten in Ihrem Interesse</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== LEISTUNGEN ===================== -->
+        <section class="section section--divider bg-dark" id="leistungen">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow" data-reveal>Leistungen</p>
+                    <h2 class="title title--lg" data-reveal style="--delay: .05s">Klare Unterstützung, wenn es darauf ankommt.</h2>
+                    <p class="lead" data-reveal style="--delay: .1s">Als geprüfter und zertifizierter Kfz-Sachverständiger mit Werkstatterfahrung seit 1998 kenne ich Fahrzeugschäden und Reparaturwege aus erster Hand – und sorge dafür, dass Sie nichts dem Zufall überlassen.</p>
+                </div>
+
+                <div class="cards">
+                    <article class="service-card" data-reveal data-tilt>
+                        <span class="service-card__num" aria-hidden="true">01</span>
+                        <div class="service-card__body">
+                            <h3 class="title title--md">Unfallgutachten</h3>
+                            <p class="text">Unabhängige Unfallgutachten sind mein Schwerpunkt. Das Gutachten dokumentiert den Schaden vollständig und nachvollziehbar – die Grundlage für Ihren optimalen Schadenersatz gegenüber der gegnerischen Versicherung.</p>
+                            <ul class="hex-list">
+                                <li>Begutachtung direkt bei Ihnen vor Ort</li>
+                                <li>Bei Bedarf Demontage in einer Partnerwerkstatt – kein verdeckter Schaden bleibt unentdeckt</li>
+                                <li>Bei unverschuldetem Unfall für Sie kostenfrei</li>
+                            </ul>
+                        </div>
+                        <div class="service-card__cta">
+                            <a class="btn btn--ghost" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Unfallgutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Unfallgutachten anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-reveal data-tilt style="--delay: .08s">
+                        <span class="service-card__num" aria-hidden="true">02</span>
+                        <div class="service-card__body">
+                            <h3 class="title title--md">Stressfreie Schadens&shy;abwicklung</h3>
+                            <p class="text">Für eine reibungslose Abwicklung arbeite ich eng mit volldigitalisierten, spezialisierten Rechtsanwaltskanzleien zusammen. Auf Wunsch vermittle ich Ihnen auch eine zuverlässige Fachwerkstatt für die Instandsetzung.</p>
+                            <ul class="hex-list">
+                                <li>Zusammenarbeit mit spezialisierten Rechtsanwaltskanzleien</li>
+                                <li>Vermittlung einer zuverlässigen Fachwerkstatt</li>
+                                <li>Persönlich erreichbar per Telefon oder E-Mail</li>
+                            </ul>
+                        </div>
+                        <div class="service-card__cta">
+                            <a class="btn btn--ghost" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Beratung%20Schadensabwicklung&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Beratung anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-reveal data-tilt style="--delay: .16s">
+                        <span class="service-card__num" aria-hidden="true">03</span>
+                        <div class="service-card__body">
+                            <h3 class="title title--md">Fahrzeug&shy;bewertung</h3>
+                            <p class="text">Nachvollziehbare Bewertung des Fahrzeugzustands als fundierte Grundlage für Ihre nächsten Schritte – damit Sie wissen, woran Sie bei Ihrem Fahrzeug sind.</p>
+                            <ul class="hex-list">
+                                <li>Einschätzung des Fahrzeugzustands</li>
+                                <li>Nachvollziehbar und verständlich aufbereitet</li>
+                                <li>Persönliche Besprechung des Ergebnisses</li>
+                            </ul>
+                        </div>
+                        <div class="service-card__cta">
+                            <a class="btn btn--ghost" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Fahrzeugbewertung&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Fahrzeugbewertung anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="contact-strip" data-reveal>
+                    <div>
+                        <h3 class="title title--sm">Direkter Kontakt</h3>
+                        <p class="text">Persönliche Erreichbarkeit per Telefon oder E-Mail – ohne Callcenter und ohne unnötige Umwege.</p>
+                    </div>
+                    <a class="btn btn--primary btn--lg" href="tel:+4917640388511">0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SCHADENSANALYSE (SCAN) ===================== -->
+        <section class="section bg-black scan" id="schadensanalyse" data-scan style="--cycle: 7s">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow" data-reveal>Schadensanalyse</p>
+                    <h2 class="title title--lg" data-reveal style="--delay: .05s">Kein verdeckter Schaden <span class="accent">bleibt unentdeckt.</span></h2>
+                    <p class="lead" data-reveal style="--delay: .1s">Bei der Begutachtung wird Ihr Fahrzeug systematisch geprüft. Bei Bedarf werden Fahrzeugteile in einer Partnerwerkstatt demontiert – so fließt jeder Schaden in das Gutachten ein und Sie erhalten Ihren optimalen Schadenersatz.</p>
+                </div>
+
+                <div class="scan__stage" role="img" aria-label="Grafik: Ein Auto wird von einer Linie abgetastet, geprüfte Bereiche leuchten nacheinander auf." data-reveal>
+                    <div class="scan__grid" aria-hidden="true"></div>
+                    <span class="scan__corner scan__corner--tl" aria-hidden="true"></span>
+                    <span class="scan__corner scan__corner--tr" aria-hidden="true"></span>
+                    <span class="scan__corner scan__corner--bl" aria-hidden="true"></span>
+                    <span class="scan__corner scan__corner--br" aria-hidden="true"></span>
+                    <span class="scan__hud" aria-hidden="true"><span class="scan__hud-dot"></span>Schadensanalyse</span>
+
+                    <div class="scan__car-wrap">
+                        <svg class="scan__car" viewBox="0 0 1000 380" aria-hidden="true" focusable="false">
+                            <defs>
+                                <linearGradient id="scanMetal" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stop-color="#e6e7e9"/>
+                                    <stop offset="0.5" stop-color="#8d8e91"/>
+                                    <stop offset="1" stop-color="#c8c9cb"/>
+                                </linearGradient>
+                                <linearGradient id="scanBody" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0" stop-color="#ffffff" stop-opacity="0.06"/>
+                                    <stop offset="1" stop-color="#ffffff" stop-opacity="0.01"/>
+                                </linearGradient>
+                            </defs>
+                            <ellipse cx="500" cy="366" rx="470" ry="10" fill="#000000" opacity="0.6"/>
+                            <path d="M40 290 L40 248 Q42 228 70 220 L300 196 Q340 192 365 172 L440 118 Q455 108 480 107 L640 104 Q665 104 680 116 L770 182 Q780 190 800 191 L925 200 Q955 204 958 232 L960 290 Q960 300 948 300 L862 300 A82 82 0 0 0 698 300 L302 300 A82 82 0 0 0 138 300 L52 300 Q40 300 40 290 Z" fill="url(#scanBody)" stroke="url(#scanMetal)" stroke-width="2.2" stroke-linejoin="round"/>
+                            <g fill="none" stroke="url(#scanMetal)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+                                <path d="M372 190 L448 128 Q458 121 472 121 L560 119 L560 190 Z"/>
+                                <path d="M576 190 L576 119 L640 118 Q655 118 666 127 L742 188 Z"/>
+                                <path d="M368 196 L372 296"/>
+                                <path d="M568 192 L568 296"/>
+                                <path d="M745 192 Q742 240 712 266"/>
+                                <path d="M470 214 L504 214"/>
+                                <path d="M640 212 L674 212"/>
+                                <path d="M70 236 Q500 214 945 222" opacity="0.6"/>
+                                <path d="M302 288 L698 288" opacity="0.6"/>
+                                <path d="M52 236 Q80 224 128 222 L122 240 Q84 244 52 248 Z"/>
+                                <path d="M908 204 L950 212 Q954 226 950 236 L912 230 Z"/>
+                                <path d="M382 184 L404 178 L410 192 L386 196 Z"/>
+                            </g>
+                            <circle cx="220" cy="300" r="64" fill="#0b0c0f" stroke="url(#scanMetal)" stroke-width="2.2"/>
+                            <circle cx="220" cy="300" r="40" fill="none" stroke="url(#scanMetal)" stroke-width="1.4" stroke-dasharray="14 7" opacity="0.85"/>
+                            <circle cx="220" cy="300" r="9" fill="url(#scanMetal)"/>
+                            <circle cx="780" cy="300" r="64" fill="#0b0c0f" stroke="url(#scanMetal)" stroke-width="2.2"/>
+                            <circle cx="780" cy="300" r="40" fill="none" stroke="url(#scanMetal)" stroke-width="1.4" stroke-dasharray="14 7" opacity="0.85"/>
+                            <circle cx="780" cy="300" r="9" fill="url(#scanMetal)"/>
+                        </svg>
+                        <span class="scan__laser" aria-hidden="true"></span>
+                        <span class="scan__spot" data-scan-x="6" style="left: 6%; top: 68%" aria-hidden="true"><span class="scan__dot">1</span><span class="scan__label">Sichtbare Schäden</span></span>
+                        <span class="scan__spot" data-scan-x="13" style="left: 13%; top: 59%" aria-hidden="true"><span class="scan__dot">2</span><span class="scan__label">Verdeckte Schäden hinter Verkleidungen</span></span>
+                        <span class="scan__spot" data-scan-x="22" style="left: 22%; top: 79%" aria-hidden="true"><span class="scan__dot">3</span><span class="scan__label">Fahrwerk &amp; Achse</span></span>
+                        <span class="scan__spot" data-scan-x="57" style="left: 57%; top: 63%" aria-hidden="true"><span class="scan__dot">4</span><span class="scan__label">Karosserie &amp; Spaltmaße</span></span>
+                        <span class="scan__spot scan__spot--left" data-scan-x="93" style="left: 93%; top: 58%" aria-hidden="true"><span class="scan__dot">5</span><span class="scan__label">Heck &amp; Beleuchtung</span></span>
+                    </div>
+                </div>
+
+                <ol class="scan__legend">
+                <li class="scan__legend-item" data-scan-x="6"><span class="scan__legend-num">1</span><span>Sichtbare Schäden</span></li>
+                <li class="scan__legend-item" data-scan-x="13"><span class="scan__legend-num">2</span><span>Verdeckte Schäden hinter Verkleidungen</span></li>
+                <li class="scan__legend-item" data-scan-x="22"><span class="scan__legend-num">3</span><span>Fahrwerk &amp; Achse</span></li>
+                <li class="scan__legend-item" data-scan-x="57"><span class="scan__legend-num">4</span><span>Karosserie &amp; Spaltmaße</span></li>
+                <li class="scan__legend-item" data-scan-x="93"><span class="scan__legend-num">5</span><span>Heck &amp; Beleuchtung</span></li>
+                </ol>
+
+                <div class="scan__cta" data-reveal>
+                    <a class="btn btn--primary btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Begutachtung&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Begutachtung anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== INSTAGRAM & TIKTOK (App-Ansicht) ===================== -->
+        <section class="section bg-black social" id="videos">
+            <div class="social__glow" aria-hidden="true"></div>
+            <span class="bg-word" aria-hidden="true">Videos</span>
+            <div class="container social__grid">
+                <div class="stack social__copy" data-reveal>
+                    <p class="eyebrow">Instagram &amp; TikTok</p>
+                    <h2 class="title title--lg">Einblicke in den Gutachter-Alltag <span class="accent">– als Video.</span></h2>
+                    <p class="lead">Auf Instagram und TikTok zeigt Oktay Sengülsen aktuelle Videos aus seiner Arbeit als Kfz-Sachverständiger in Koblenz. Folgen Sie SGS und bleiben Sie auf dem Laufenden.</p>
+                    <div class="handle-cards">
+                        <a class="handle-card" href="https://www.instagram.com/sgs_kfz_gutachter" target="_blank" rel="noopener noreferrer">
+                            <span class="story-ring"><img src="assets/img/favicon-192.png" alt="" width="48" height="48"></span>
+                            <span class="handle-card__text"><strong>@sgs_kfz_gutachter</strong><span>Instagram · Reels &amp; Beiträge</span></span>
+                            <span class="handle-card__go handle-card__go--ig">Folgen</span>
+                        </a>
+                        <a class="handle-card" href="https://www.tiktok.com/@sgs.gutachter.koblenz" target="_blank" rel="noopener noreferrer">
+                            <span class="story-ring story-ring--tt"><img src="assets/img/favicon-192.png" alt="" width="48" height="48"></span>
+                            <span class="handle-card__text"><strong>@sgs.<wbr>gutachter.<wbr>koblenz</strong><span>TikTok · Aktuelle Videos</span></span>
+                            <span class="handle-card__go handle-card__go--tt">Folgen</span>
+                        </a>
+                    </div>
+                    <p class="small-note">Datenschutz: Diese Seite lädt nichts von Instagram oder TikTok. Erst wenn Sie auf einen Link klicken, öffnet sich die jeweilige Plattform.</p>
+                </div>
+
+                <div class="social-stage" role="group" aria-label="Vorschau des Instagram-Profils und eines TikTok-Videos von SGS Gutachter Koblenz">
+                    <a class="appphone appphone--ig" href="https://www.instagram.com/sgs_kfz_gutachter" target="_blank" rel="noopener noreferrer" aria-label="Instagram-Profil @sgs_kfz_gutachter öffnen" data-reveal>
+                        <span class="appphone__island" aria-hidden="true"></span>
+                        <span class="appphone__screen ig" aria-hidden="true">
+                            <span class="ig__status"><span>9:41</span><span class="ig__status-icons"><i></i><i></i><i></i></span></span>
+                            <span class="ig__top"><span class="ig__user">sgs_kfz_gutachter</span><span class="ig__icons"><i class="ig__plus"></i><i class="ig__menu"></i></span></span>
+                            <span class="ig__profile">
+                                <span class="story-ring story-ring--lg"><img src="assets/img/favicon-192.png" alt=""></span>
+                                <span class="ig__name"><strong>SGS Kfz-Sachverständiger</strong><span>Kfz-Gutachter · Koblenz</span></span>
+                            </span>
+                            <span class="ig__bio">
+                                <span>Unfallgutachten · Begutachtung vor Ort</span>
+                                <span>Geprüft &amp; zertifiziert · seit 1998 in der Kfz-Branche</span>
+                                <span class="ig__link">sgs-gutachter-koblenz.de</span>
+                            </span>
+                            <span class="ig__btns"><span class="is-primary">Folgen</span><span>Nachricht</span><span class="ig__btn-sm">+</span></span>
+                            <span class="ig__hl">
+                                <span><b class="hl--red">VOR ORT</b>Vor Ort</span>
+                                <span><b>GUTACHTEN</b>Gutachten</span>
+                                <span><b>KOBLENZ</b>Koblenz</span>
+                                <span><b>TIPPS</b>Tipps</span>
+                            </span>
+                            <span class="ig__tabs"><span class="is-active"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 8.5h18M10 12v6l5-3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></span>
+                            <span class="ig__cells">
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-1.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--red">Unfall&shy;gutachten</span><span class="ig-cell__reel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 8.5h18M10 12v6l5-3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-2.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--dark">Vor Ort in Koblenz</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-3.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--silver">Seit 1998</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-4.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--dark">Kostenfrei bei unver&shy;schul&shy;detem Unfall</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-5.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--outline">Schadens&shy;analyse</span><span class="ig-cell__reel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 8.5h18M10 12v6l5-3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-6.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--silver">Geprüft &amp; zerti&shy;fiziert</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-7.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--dark">Ihr Gutachter in Koblenz</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-8.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--red">0176 40388511</span></span>
+                                <span class="ig-cell" data-media><img src="assets/img/social/post-9.jpg" alt="" loading="lazy" data-fallback><span class="ig-tile ig-tile--dark">Jetzt folgen</span></span>
+                            </span>
+                        </span>
+                    </a>
+
+                    <div class="appphone appphone--tt" data-reveal style="--delay: .15s">
+                        <span class="appphone__island" aria-hidden="true"></span>
+                        <span class="appphone__screen tt" data-tt>
+                            <span class="tt__poster" aria-hidden="true">
+                                <svg class="tt__poster-hex" viewBox="0 0 120 104" focusable="false"><path d="M31 3 H89 L117 52 L89 101 H31 L3 52 Z" pathLength="1"/></svg>
+                                <img src="assets/img/logo-sgs.png" alt="" width="900" height="317">
+                                <span class="tt__poster-scan"></span>
+                            </span>
+                            <video class="tt__video" src="assets/video/sgs-video.mp4" muted loop playsinline preload="metadata" aria-label="Video von SGS Gutachter Koblenz"></video>
+                            <span class="tt__shade" aria-hidden="true"></span>
+                            <span class="tt__status" aria-hidden="true"><span>9:41</span><span class="ig__status-icons"><i></i><i></i><i></i></span></span>
+                            <span class="tt__tabs" aria-hidden="true"><span>Folge ich</span><span class="is-active">Für dich</span></span>
+                            <button class="tt__sound" type="button" aria-label="Ton einschalten" aria-pressed="false" hidden><svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l4 6M21 9l-4 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4zM17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                            <span class="tt__rail" aria-hidden="true">
+                                <span class="tt__avatar"><img src="assets/img/favicon-192.png" alt=""><i>+</i></span>
+                                <span class="tt__act tt__act--liked"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="currentColor"/></svg></span>
+                                <span class="tt__act"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5c-5 0-9 3.4-9 7.7 0 2.3 1.2 4.4 3.1 5.8L5.5 20.5l4.1-2.3c.8.2 1.6.3 2.4.3 5 0 9-3.4 9-7.6S17 3.5 12 3.5z" fill="currentColor"/></svg></span>
+                                <span class="tt__act"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z" fill="currentColor"/></svg></span>
+                                <span class="tt__act"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 4.5 21 12l-8 7.5v-4.6c-5.4 0-8.6 1.5-10.5 4.9.6-5.7 3.6-10.3 10.5-11.2z" fill="currentColor"/></svg></span>
+                                <span class="tt__disc"><img src="assets/img/favicon-192.png" alt=""></span>
+                            </span>
+                            <span class="tt__hearts" aria-hidden="true"></span>
+                            <span class="tt__meta">
+                                <strong>@sgs.gutachter.koblenz</strong>
+                                <span class="tt__caption">Unfall gehabt? So läuft eine Begutachtung direkt vor Ort ab. #kfzgutachter #koblenz #unfallgutachten</span>
+                                <span class="tt__music"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.5 0 .9.1 1.3.3V5l11-2v12.5a2.5 2.5 0 1 1-2.5-2.5c.5 0 .9.1 1.3.3V6.4L9 7.8z" fill="currentColor"/></svg><span class="tt__marquee"><span>Originalton – SGS Gutachter Koblenz · Originalton – SGS Gutachter Koblenz · </span></span></span>
+                                <a class="tt__cta" href="https://www.tiktok.com/@sgs.gutachter.koblenz" target="_blank" rel="noopener noreferrer">Mehr auf TikTok ansehen</a>
+                            </span>
+                            <span class="tt__progress" aria-hidden="true"><i></i></span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABLAUF ===================== -->
+        <section class="section bg-black ablauf" id="ablauf">
+            <div class="container">
+                <div class="ablauf__head">
+                    <p class="eyebrow" data-reveal>So läuft es ab</p>
+                    <h2 class="title title--lg" data-reveal style="--delay: .05s">In vier Schritten zu Ihrem Gutachten.</h2>
+                </div>
+
+                <ol class="steps" data-timeline>
+                    <li class="steps__track" aria-hidden="true"><span data-timeline-fill></span></li>
+                    <li class="step" data-reveal>
+                        <div class="step__marker"><span class="step__badge">01</span><span class="step__rule" aria-hidden="true"></span></div>
+                        <h3 class="title title--sm">Kontakt aufnehmen</h3>
+                        <p class="text">Rufen Sie an oder schreiben Sie eine E-Mail. Gemeinsam vereinbaren wir zeitnah einen Termin.</p>
+                    </li>
+                    <li class="step" data-reveal style="--delay: .1s">
+                        <div class="step__marker"><span class="step__badge">02</span><span class="step__rule" aria-hidden="true"></span></div>
+                        <h3 class="title title--sm">Begutachtung vor Ort</h3>
+                        <p class="text">Die Begutachtung erfolgt direkt bei Ihnen vor Ort. Bei Bedarf werden Fahrzeugteile in einer Partnerwerkstatt demontiert – damit garantiert kein verdeckter Schaden übersehen wird.</p>
+                    </li>
+                    <li class="step" data-reveal style="--delay: .2s">
+                        <div class="step__marker"><span class="step__badge">03</span><span class="step__rule" aria-hidden="true"></span></div>
+                        <h3 class="title title--sm">Gutachten erhalten</h3>
+                        <p class="text">Sie erhalten ein nachvollziehbares Gutachten – und eine verständliche Erklärung der Ergebnisse.</p>
+                    </li>
+                    <li class="step" data-reveal style="--delay: .3s">
+                        <div class="step__marker"><span class="step__badge">04</span><span class="step__rule" aria-hidden="true"></span></div>
+                        <h3 class="title title--sm">Stressfreie Abwicklung</h3>
+                        <p class="text">Auf Wunsch übernehmen spezialisierte, volldigitalisierte Rechtsanwaltskanzleien die Abwicklung – und Sie erhalten die Vermittlung einer zuverlässigen Fachwerkstatt.</p>
+                    </li>
+                </ol>
+
+                <div class="info-box" data-reveal>
+                    <div class="info-box__copy">
+                        <h3 class="title title--md">Gut zu wissen</h3>
+                        <p class="text">Bei einem unverschuldeten Unfall ist der gesamte Service des Gutachters für Sie kostenfrei – die Gebühren übernimmt die Versicherung des Unfallverursachers. Sie dürfen Ihren Kfz-Gutachter dabei selbst wählen und müssen nicht den Gutachter der gegnerischen Versicherung akzeptieren.</p>
+                        <p class="small-note">Bei sehr kleinen Schäden (Bagatellschäden) kann das abweichen. Allgemeine Information, keine Rechtsberatung.</p>
+                    </div>
+                    <a class="btn btn--primary btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Jetzt unverbindlich anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== UNFALL-CHECK ===================== -->
+        <section class="section bg-dark check" id="unfall-check">
+            <div class="check__glow" aria-hidden="true"></div>
+            <div class="container check__grid">
+                <div class="stack" data-reveal>
+                    <p class="eyebrow">Unfall-Check</p>
+                    <h2 class="title title--lg">Unfall gehabt? <span class="accent">In 30 Sekunden wissen Sie mehr.</span></h2>
+                    <p class="lead">Beantworten Sie drei kurze Fragen und erfahren Sie, ob das Gutachten für Sie kostenfrei sein kann – und was jetzt der nächste Schritt ist.</p>
+                    <p class="small-note">Allgemeine Orientierung, keine Rechtsberatung. Jeder Fall ist anders.</p>
+                </div>
+
+                <div class="check__card" data-check data-reveal style="--delay: .1s">
+                    <div class="check__progress-row">
+                        <span class="check__progress-text" aria-live="polite" data-check-progress>Frage 1 von 3</span>
+                        <span class="check__hexes" aria-hidden="true"><span class="check__hex is-active"></span><span class="check__hex"></span><span class="check__hex"></span></span>
+                    </div>
+                    <div class="check__bar" aria-hidden="true"><span class="check__bar-fill" data-check-bar></span></div>
+
+                    <div class="check__panels" tabindex="-1" data-check-panels>
+                        <fieldset class="check__panel is-active" data-step="q1">
+                            <legend class="check__question">Wer hat den Unfall verursacht?</legend>
+                            <div class="check__options">
+                                    <button type="button" class="check__option" data-next="q2"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Der andere Beteiligte</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                                    <button type="button" class="check__option" data-next="own"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Ich selbst</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                                    <button type="button" class="check__option" data-next="unclear"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Das ist noch unklar</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                            </div>
+                        </fieldset>
+                        <fieldset class="check__panel" data-step="q2" hidden>
+                            <legend class="check__question">Wie groß ist der Schaden ungefähr?</legend>
+                            <div class="check__options">
+                                    <button type="button" class="check__option" data-next="q3"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Deutlich sichtbar, z. B. Delle oder Bruch</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                                    <button type="button" class="check__option" data-next="small"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Nur ein kleiner Kratzer</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                                    <button type="button" class="check__option" data-next="q3"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Kann ich nicht einschätzen</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                            </div>
+                        </fieldset>
+                        <fieldset class="check__panel" data-step="q3" hidden>
+                            <legend class="check__question">Ist Ihr Fahrzeug noch fahrbereit?</legend>
+                            <div class="check__options">
+                                    <button type="button" class="check__option" data-next="free" data-driveable="yes"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Ja</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                                    <button type="button" class="check__option" data-next="free" data-driveable="no"><span class="check__option-hex" aria-hidden="true"></span><span class="check__option-label">Nein / nicht sicher</span><span class="check__option-arrow" aria-hidden="true"></span></button>
+                            </div>
+                        </fieldset>
+
+                        <div class="check__panel check__result check__result--good" data-step="free" hidden>
+                            <span class="check__result-icon" aria-hidden="true"></span>
+                            <h3 class="check__result-title">Gute Nachricht: Das Gutachten ist für Sie in der Regel kostenfrei.</h3>
+                            <p class="check__result-text">Bei einem unverschuldeten Unfall übernimmt die Versicherung des Unfallverursachers die Gebühren des Gutachters. Sie dürfen Ihren Kfz-Gutachter selbst wählen und müssen nicht den Gutachter der gegnerischen Versicherung akzeptieren.</p>
+                            <p class="check__result-extra" data-check-not-driveable hidden>Ihr Auto fährt nicht mehr? Kein Problem – die Begutachtung erfolgt direkt bei Ihnen vor Ort.</p>
+                            <div class="check__actions">
+                                <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen: 0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                                <a class="btn btn--outline btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">E-Mail schreiben<span class="btn__arrow" aria-hidden="true"></span></a>
+                            </div>
+                        </div>
+                        <div class="check__panel check__result" data-step="small" hidden>
+                            <span class="check__result-icon" aria-hidden="true"></span>
+                            <h3 class="check__result-title">Bei kleinen Schäden lohnt sich ein kurzes Gespräch.</h3>
+                            <p class="check__result-text">Bei sehr kleinen Schäden (Bagatellschäden) übernimmt die Versicherung die Gutachterkosten unter Umständen nicht. Ein kurzer Anruf klärt, was in Ihrem Fall sinnvoll ist.</p>
+                            <div class="check__actions">
+                                <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen: 0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                                <a class="btn btn--outline btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">E-Mail schreiben<span class="btn__arrow" aria-hidden="true"></span></a>
+                            </div>
+                        </div>
+                        <div class="check__panel check__result" data-step="own" hidden>
+                            <span class="check__result-icon" aria-hidden="true"></span>
+                            <h3 class="check__result-title">Selbst verursacht? Wir beraten Sie trotzdem gern.</h3>
+                            <p class="check__result-text">Bei einem selbst verursachten Unfall trägt keine gegnerische Versicherung die Gutachterkosten. Ob ein Gutachten oder eine Fahrzeugbewertung für Sie sinnvoll ist, klären wir in einem kurzen Gespräch.</p>
+                            <div class="check__actions">
+                                <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen: 0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                                <a class="btn btn--outline btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">E-Mail schreiben<span class="btn__arrow" aria-hidden="true"></span></a>
+                            </div>
+                        </div>
+                        <div class="check__panel check__result" data-step="unclear" hidden>
+                            <span class="check__result-icon" aria-hidden="true"></span>
+                            <h3 class="check__result-title">Schuldfrage offen? Jetzt den Schaden sichern.</h3>
+                            <p class="check__result-text">Gerade wenn die Schuldfrage noch nicht geklärt ist, hilft eine frühe, unabhängige Dokumentation des Schadens. Rufen Sie an – wir besprechen das weitere Vorgehen.</p>
+                            <div class="check__actions">
+                                <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen: 0176 40388511<span class="btn__arrow" aria-hidden="true"></span></a>
+                                <a class="btn btn--outline btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">E-Mail schreiben<span class="btn__arrow" aria-hidden="true"></span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="check__nav">
+                        <button type="button" class="check__nav-btn" data-check-back hidden>Zurück</button>
+                        <button type="button" class="check__nav-btn" data-check-restart hidden>Check neu starten</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== UNFALL – WAS TUN? ===================== -->
+        <section class="section section--divider bg-black guide" id="unfall-ratgeber">
+            <div class="container guide__grid">
+                <div class="stack guide__side" data-reveal>
+                    <p class="eyebrow">Ratgeber</p>
+                    <h2 class="title title--lg">Unfall – was tun? <span class="accent">In sechs Schritten richtig handeln.</span></h2>
+                    <p class="lead">Nach einem Unfall zählt jede Minute und jeder Beleg. Diese Schritte helfen Ihnen, nichts Wichtiges zu vergessen.</p>
+                    <div class="btn-row">
+                        <a class="btn btn--primary btn--lg" href="tel:+4917640388511">Jetzt anrufen<span class="btn__arrow" aria-hidden="true"></span></a>
+                    </div>
+                    <p class="small-note">Allgemeine Orientierung, keine Rechtsberatung. Im Notfall gilt immer: zuerst Menschen helfen und den Notruf 112 wählen.</p>
+                </div>
+                <div class="acc-list" data-reveal style="--delay: .1s">
+                        <details class="acc" open>
+                            <summary><span class="acc__num">01</span><span class="acc__title">Unfallstelle sichern</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Warnblinkanlage einschalten, Warnweste anziehen und das Warndreieck in ausreichendem Abstand aufstellen. Bringen Sie sich und andere aus dem Gefahrenbereich.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__num">02</span><span class="acc__title">Verletzte versorgen und Hilfe rufen</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Leisten Sie Erste Hilfe und rufen Sie bei Verletzten sofort den Notruf 112. Die Polizei (110) sollten Sie besonders bei Verletzten, unklarer Schuldfrage oder Fahrerflucht hinzuziehen.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__num">03</span><span class="acc__title">Beweise sichern</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Fotografieren Sie die Unfallstelle, die Position der Fahrzeuge, alle Schäden und die Kennzeichen. Notieren Sie Namen und Kontaktdaten von Zeugen.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__num">04</span><span class="acc__title">Daten austauschen</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Notieren Sie Name, Anschrift, Kennzeichen und Versicherung des Unfallgegners. Unterschreiben Sie vor Ort kein Schuldanerkenntnis.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__num">05</span><span class="acc__title">Versicherung informieren</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Melden Sie den Unfall zeitnah Ihrer eigenen Kfz-Versicherung – auch wenn Sie nicht schuld sind.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__num">06</span><span class="acc__title">Eigenen Gutachter beauftragen</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Bei einem unverschuldeten Unfall dürfen Sie Ihren Kfz-Gutachter selbst wählen. Die Kosten übernimmt in der Regel die Versicherung des Unfallverursachers (Ausnahme: Bagatellschäden). Ein Anruf genügt – die Begutachtung erfolgt direkt bei Ihnen vor Ort.</p></div>
+                        </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ÜBER MICH ===================== -->
+        <section class="section section--divider bg-dark about-section" id="ueber-mich">
+            <span class="bg-word bg-word--about" aria-hidden="true">Seit 1998</span>
+            <div class="container about">
+                <figure class="portrait" data-reveal>
+                    <div class="hex-frame hex-frame--tall" data-media>
+                        <div class="hex-frame__edge" aria-hidden="true"></div>
+                        <div class="hex-frame__inner">
+                            <img src="assets/img/inhaber.jpg" alt="Oktay Sengülsen, geprüfter und zertifizierter Kfz-Sachverständiger in Koblenz" width="900" height="1000" loading="lazy">
+                            <div class="hex-frame__sheen" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <figcaption class="portrait__caption">
+                        <span class="portrait__name">Oktay Sengülsen</span>
+                        <span class="portrait__role">Inhaber · Geprüfter &amp; zertifizierter Kfz-Sachverständiger</span>
+                    </figcaption>
+                </figure>
+
+                <div class="stack" data-reveal style="--delay: .1s">
+                    <p class="eyebrow">Über mich</p>
+                    <h2 class="title title--lg">Ihr persönlicher Ansprechpartner in Koblenz.</h2>
+                    <p class="text">Seit 1998 bin ich in der Kfz-Branche verankert. Als geprüfter und zertifizierter Kfz-Sachverständiger sowie ehemaliger Inhaber eines Kfz-Servicebetriebs kenne ich Fahrzeugschäden, Reparaturwege und Werkstattpraxis aus erster Hand.</p>
+                    <p class="text">Mit der Gründung meines eigenen Sachverständigenbüros im Jahr 2025 bündele ich diese gesamte Erfahrung für Ihren optimalen Schadenersatz. Bei SGS sprechen Sie immer direkt mit mir – persönlich erreichbar, zuverlässig und unkompliziert.</p>
+                    <blockquote class="quote">
+                        <p>„Ein Unfall ist ärgerlich genug – bei der Schadensabwicklung sollten Sie nichts dem Zufall überlassen.“</p>
+                        <cite>Oktay Sengülsen, Inhaber</cite>
+                    </blockquote>
+                    <dl class="facts">
+                        <div><dt>Qualifikation</dt><dd>Geprüfter &amp; zertifizierter Kfz-Sachverständiger</dd></div>
+                        <div><dt>Kfz-Branche</dt><dd>Seit 1998</dd></div>
+                        <div><dt>Werkstattpraxis</dt><dd>Ehemaliger Inhaber eines Kfz-Servicebetriebs</dd></div>
+                        <div><dt>Eigenes Büro</dt><dd>Gegründet 2025 in Koblenz</dd></div>
+                        <div><dt>Schwerpunkt</dt><dd>Unabhängige Unfallgutachten</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FAQ ===================== -->
+        <section class="section bg-black faq" id="faq">
+            <div class="container faq__inner">
+                <div class="faq__head" data-reveal>
+                    <p class="eyebrow">Häufige Fragen</p>
+                    <h2 class="title title--lg">Gut zu wissen <span class="accent">vor dem Gutachten.</span></h2>
+                </div>
+                <div class="acc-list acc-list--faq" data-reveal style="--delay: .1s">
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Wer bezahlt den Kfz-Gutachter?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Bei einem unverschuldeten Unfall übernimmt die Versicherung des Unfallverursachers die Gebühren des Gutachters – für Sie ist das Gutachten in der Regel kostenfrei. Bei sehr kleinen Schäden (Bagatellschäden) kann das abweichen.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Muss ich den Gutachter der gegnerischen Versicherung akzeptieren?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Nein. Wenn Sie unverschuldet in einen Unfall geraten sind, dürfen Sie Ihren Kfz-Gutachter selbst wählen und müssen nicht den Gutachter der gegnerischen Versicherung akzeptieren.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Kommen Sie zur Begutachtung zu mir?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Ja. Die Begutachtung erfolgt direkt bei Ihnen vor Ort – auch wenn Ihr Fahrzeug nicht mehr fahrbereit ist.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Was passiert, wenn ein Schaden nicht sichtbar ist?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Bei Bedarf werden Fahrzeugteile in einer Partnerwerkstatt demontiert. So wird kein verdeckter Schaden übersehen und alles fließt in das Gutachten ein.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Helfen Sie auch bei der Abwicklung mit der Versicherung?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Für eine reibungslose Abwicklung arbeitet SGS eng mit volldigitalisierten, spezialisierten Rechtsanwaltskanzleien zusammen. Auf Wunsch wird Ihnen auch eine zuverlässige Fachwerkstatt für die Instandsetzung vermittelt.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Was ist ein Bagatellschaden?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Ein Bagatellschaden ist ein sehr geringer Schaden, bei dem ein Gutachten im Verhältnis zu teuer wäre. In solchen Fällen übernimmt die Versicherung die Gutachterkosten unter Umständen nicht. Ein kurzer Anruf klärt, was in Ihrem Fall sinnvoll ist.</p></div>
+                        </details>
+                        <details class="acc">
+                            <summary><span class="acc__q" aria-hidden="true">?</span><span class="acc__title">Wie erreiche ich Sie am schnellsten?</span><span class="acc__icon" aria-hidden="true"></span></summary>
+                            <div class="acc__body"><p>Am schnellsten telefonisch unter 0176 40388511 – rund um die Uhr, von Montag bis Sonntag. Alternativ per E-Mail an info@sgs-gutachter.de.</p></div>
+                        </details>
+                </div>
+                <p class="small-note faq__note">Allgemeine Informationen, keine Rechtsberatung. Jeder Fall ist anders – rufen Sie im Zweifel einfach an.</p>
+            </div>
+        </section>
+
+        <!-- ===================== KONTAKT ===================== -->
+        <section class="section bg-black" id="kontakt">
+            <div class="container kontakt__grid">
+                <div class="stack" data-reveal>
+                    <p class="eyebrow">Kontakt</p>
+                    <h2 class="title title--lg">Sie benötigen einen Gutachter?</h2>
+                    <p class="lead">Rufen Sie direkt an oder schreiben Sie eine E-Mail – Sie erreichen Oktay Sengülsen persönlich.</p>
+
+                    <a class="big-phone" href="tel:+4917640388511">
+                        <span class="channel-label">Telefon</span>
+                        <span class="big-phone__number">0176 40388511</span>
+                    </a>
+
+                    <div class="channels">
+                        <a class="channel" href="mailto:info@sgs-gutachter.de">
+                            <span class="channel-label">E-Mail</span>
+                            <span class="channel__value">info@sgs-gutachter.de</span>
+                        </a>
+                        <a class="channel" href="https://www.google.com/maps/search/?api=1&amp;query=Josef-Cornelius-Str.%201%2C%2056070%20Koblenz" target="_blank" rel="noopener noreferrer">
+                            <span class="channel-label">Standort</span>
+                            <span class="channel__value">Josef-Cornelius-Str. 1, 56070 Koblenz</span>
+                        </a>
+                    </div>
+
+                    <div class="copy-row">
+                        <button class="copy-chip" type="button" data-copy="0176 40388511" data-copy-done="Nummer kopiert">Nummer kopieren</button>
+                        <button class="copy-chip" type="button" data-copy="info@sgs-gutachter.de" data-copy-done="E-Mail kopiert">E-Mail kopieren</button>
+                    </div>
+
+                    <div class="btn-row">
+                        <a class="btn btn--primary btn--lg" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A">Jetzt unverbindlich anfragen<span class="btn__arrow" aria-hidden="true"></span></a>
+                        <a class="btn btn--outline btn--lg" href="https://www.google.com/maps/search/?api=1&amp;query=Josef-Cornelius-Str.%201%2C%2056070%20Koblenz" target="_blank" rel="noopener noreferrer">Route planen<span class="btn__arrow" aria-hidden="true"></span></a>
+                    </div>
+
+                    <div class="social-links">
+                        <p class="small-note">Folgen Sie SGS Gutachter Koblenz</p>
+                        <div class="social-links__list">
+                            <a class="btn btn--ghost" href="https://www.instagram.com/sgs_kfz_gutachter" target="_blank" rel="noopener noreferrer">Instagram<span class="btn__arrow" aria-hidden="true"></span></a>
+                            <a class="btn btn--ghost" href="https://www.tiktok.com/@sgs.gutachter.koblenz" target="_blank" rel="noopener noreferrer">TikTok<span class="btn__arrow" aria-hidden="true"></span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hours" aria-labelledby="hours-title" data-reveal style="--delay: .12s">
+                    <h3 class="title title--md" id="hours-title">Erreichbarkeit</h3>
+                    <p class="live live--block" data-live><span class="live__dot" aria-hidden="true"></span><span data-live-text>Erreichbarkeit</span></p>
+                    <table>
+                        <tbody>
+                            <tr data-day="1"><th scope="row">Montag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="2"><th scope="row">Dienstag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="3"><th scope="row">Mittwoch<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="4"><th scope="row">Donnerstag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="5"><th scope="row">Freitag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="6"><th scope="row">Samstag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                            <tr data-day="7"><th scope="row">Sonntag<span class="today-tag">Heute</span></th><td>Rund um die Uhr</td></tr>
+                        </tbody>
+                    </table>
+                </aside>
+            </div>
+        </section>
     </main>
 
-    <!-- FOOTER -->
+    <!-- ===================== MOBILE AKTIONSLEISTE (nur auf dem Handy) ===================== -->
+    <nav class="mobile-bar" aria-label="Schnellkontakt" data-mobile-bar>
+        <ul class="mobile-bar__list">
+            <li><a class="mobile-bar__item mobile-bar__item--primary" href="tel:+4917640388511"><span class="mobile-bar__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg></span><span>Anrufen</span></a></li>
+            <!-- WhatsApp: Zeile einkommentieren und Nummer eintragen, sobald verfügbar
+            <li><a class="mobile-bar__item" href="https://wa.me/4917640388511" target="_blank" rel="noopener noreferrer"><span class="mobile-bar__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-5 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span>WhatsApp</span></a></li>
+            -->
+            <li><a class="mobile-bar__item" href="mailto:info@sgs-gutachter.de?subject=Anfrage%20Kfz-Gutachten&amp;body=Guten%20Tag%20Herr%20Seng%C3%BClsen%2C%0D%0A%0D%0A"><span class="mobile-bar__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm1.8.3 7.2 5.4 7.2-5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span>E-Mail</span></a></li>
+            <li><a class="mobile-bar__item" href="https://www.google.com/maps/search/?api=1&amp;query=Josef-Cornelius-Str.%201%2C%2056070%20Koblenz" target="_blank" rel="noopener noreferrer"><span class="mobile-bar__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span><span>Route</span></a></li>
+        </ul>
+    </nav>
 
-    <footer>
-        <div class="footer-inhalt">
+    <a class="to-top" href="#start" aria-label="Nach oben" data-to-top>
+        <svg class="to-top__ring" viewBox="0 0 56 56" aria-hidden="true" focusable="false"><circle cx="28" cy="28" r="25" pathLength="1"/></svg>
+        <span class="to-top__hex" aria-hidden="true"></span>
+    </a>
 
-            <span>
-                © <span id="jahr"></span> SGS Kfz-Sachverständiger Koblenz
-            </span>
-
-            <div class="footer-links">
-
-                <button type="button" data-popup="impressumPopup">
-                    Impressum
-                </button>
-
-                <span>·</span>
-
-                <button type="button" data-popup="datenschutzPopup">
-                    Datenschutz
-                </button>
-
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" aria-label="SGS Kfz-Sachverständiger Koblenz – zur Startseite">
+                        <img src="assets/img/logo-sgs.png" alt="SGS Kfz-Sachverständiger Koblenz" width="900" height="317" loading="lazy">
+                    </a>
+                    <p>Unabhängige Unfallgutachten in Koblenz – persönlich, zuverlässig und unkompliziert.</p>
+                    <ul class="footer-social">
+                        <li><a href="https://www.instagram.com/sgs_kfz_gutachter" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@sgs.gutachter.koblenz" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                    </ul>
+                </div>
+                <nav class="footer-col" aria-label="Kontakt">
+                    <p class="footer-col__title">Kontakt</p>
+                    <ul>
+                        <li><a href="tel:+4917640388511">0176 40388511</a></li>
+                        <li><a href="mailto:info@sgs-gutachter.de">info@sgs-gutachter.de</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Josef-Cornelius-Str.%201%2C%2056070%20Koblenz" target="_blank" rel="noopener noreferrer">Josef-Cornelius-Str. 1, 56070 Koblenz</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-label="Seiten">
+                    <p class="footer-col__title">Seiten</p>
+                    <ul>
+                        <li><a href="#leistungen">Leistungen</a></li>
+                        <li><a href="#videos">Videos</a></li>
+                        <li><a href="#ablauf">Ablauf</a></li>
+                        <li><a href="#unfall-ratgeber">Unfall – was tun?</a></li>
+                        <li><a href="#ueber-mich">Über mich</a></li>
+                        <li><a href="#faq">Häufige Fragen</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </nav>
             </div>
-
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> SGS Kfz-Sachverständiger Koblenz</p>
+                <ul class="footer-legal">
+                    <li><a href="impressum.html">Impressum</a></li>
+                    <li><a href="datenschutz.html">Datenschutz</a></li>
+                </ul>
+            </div>
         </div>
     </footer>
 
-    <!-- ÜBER UNS -->
-
-    <div class="popup-hintergrund" id="ueberUnsPopup">
-        <div class="popup">
-
-            <button type="button" class="popup-schliessen" aria-label="Fenster schließen">
-
-                ×
-            </button>
-
-            <h2>Über uns</h2>
-
-            <p>
-                SGS Gutachter Koblenz ist Ihr Ansprechpartner für Unfallgutachten und Fahrzeugbewertungen in Koblenz.
-            </p>
-
-            <p>
-                Folgen Sie SGS Gutachter Koblenz auf Social Media.
-            </p>
-
-            <div class="social-media">
-
-                <button type="button" class="social-link" id="tiktokButton">
-
-                    TikTok
-                </button>
-
-                <button type="button" class="social-link" id="instagramButton">
-
-                    Instagram
-                </button>
-
-            </div>
-
-        </div>
-    </div>
-
-    <!-- KONTAKT -->
-
-    <div class="popup-hintergrund" id="kontaktPopup">
-        <div class="popup">
-
-            <button type="button" class="popup-schliessen" aria-label="Fenster schließen">
-
-                ×
-            </button>
-
-            <h2>Kontakt</h2>
-
-            <div class="info-liste">
-
-                <div class="info-zeile">
-                    <span class="info-symbol">☎</span>
-
-                    <div>
-                        <small>Telefon</small>
-
-                        <button type="button" class="kontakt-link" id="telefonButton">
-
-                            +49 176 40388511
-                        </button>
-                    </div>
-                </div>
-
-                <div class="info-zeile">
-                    <span class="info-symbol">✉</span>
-
-                    <div>
-                        <small>E-Mail</small>
-
-                        <button type="button" class="kontakt-link" id="kontaktEmailButton">
-
-                            info@sgs-gutachter.de
-                        </button>
-                    </div>
-                </div>
-
-                <div class="info-zeile">
-                    <span class="info-symbol">●</span>
-
-                    <div>
-                        <small>Standort</small>
-
-                        <button type="button" class="kontakt-link" id="kontaktStandortButton">
-
-                            Josef-Cornelius-Str. 31, 56070 Koblenz
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-
-    <!-- ÖFFNUNGSZEITEN -->
-
-    <div class="popup-hintergrund" id="oeffnungszeitenPopup">
-        <div class="popup">
-
-            <button type="button" class="popup-schliessen" aria-label="Fenster schließen">
-
-                ×
-            </button>
-
-            <h2>Öffnungszeiten</h2>
-
-            <table class="oeffnungszeiten">
-                <tbody>
-                    <tr>
-                        <td>Montag</td>
-                        <td>08:00 – 18:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Dienstag</td>
-                        <td>08:00 – 18:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Mittwoch</td>
-                        <td>08:00 – 18:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Donnerstag</td>
-                        <td>08:00 – 18:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Freitag</td>
-                        <td>08:00 – 18:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Samstag</td>
-                        <td>08:00 – 16:00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Sonntag</td>
-                        <td>Geschlossen</td>
-                    </tr>
-                </tbody>
-            </table>
-
-        </div>
-    </div>
-
-    <!-- IMPRESSUM -->
-
-    <div class="popup-hintergrund" id="impressumPopup">
-        <div class="popup popup-breit">
-
-            <button type="button" class="popup-schliessen" aria-label="Fenster schließen">
-
-                ×
-            </button>
-
-            <h2>Impressum</h2>
-
-            <h3>Angaben gemäß § 5 TMG</h3>
-
-            <p>
-                <strong>SGS Kfz-Sachverständiger Koblenz</strong><br> Oktay Sengülsen<br> Arenberger Str. 71<br> 56077 Koblenz
-            </p>
-
-            <h3>Kontakt</h3>
-
-            <p>
-                Telefon: 0176 40388511<br> E-Mail: info@sgs-gutachter.de
-            </p>
-
-            <h3>Vertreten durch</h3>
-
-            <p>Oktay Sengülsen</p>
-
-            <h3>Berufsbezeichnung</h3>
-
-            <p>Kfz-Sachverständiger</p>
-
-        </div>
-    </div>
-
-    <!-- DATENSCHUTZ -->
-
-    <div class="popup-hintergrund" id="datenschutzPopup">
-        <div class="popup popup-breit">
-
-            <button type="button" class="popup-schliessen" aria-label="Fenster schließen">
-
-                ×
-            </button>
-
-            <h2>Datenschutzerklärung</h2>
-
-            <h3>1. Verantwortlicher</h3>
-
-            <p>
-                SGS Kfz-Sachverständiger Koblenz<br> Oktay Sengülsen<br> Arenberger Str. 71<br> 56077 Koblenz<br> E-Mail: info@sgs-gutachter.de
-            </p>
-
-            <h3>2. Verarbeitung personenbezogener Daten</h3>
-
-            <p>
-                Wir verarbeiten personenbezogene Daten, beispielsweise Name, Telefonnummer und E-Mail-Adresse, die Sie uns freiwillig per Telefon oder E-Mail mitteilen.
-            </p>
-
-            <h3>3. Zwecke der Datenverarbeitung</h3>
-
-            <p>
-                Die Verarbeitung erfolgt zur Kontaktaufnahme, Terminvereinbarung, Erstellung von Kfz-Gutachten, Rechnungsstellung und Abwicklung von Aufträgen.
-            </p>
-
-            <h3>4. Rechtsgrundlage</h3>
-
-            <p>
-                Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO und Art. 6 Abs. 1 lit. f DSGVO.
-            </p>
-
-            <h3>5. Weitergabe von Daten</h3>
-
-            <p>
-                Eine Weitergabe kann im Rahmen des Gutachtens an Versicherungen, Rechtsanwälte oder eingesetzte Dienstleister erfolgen.
-            </p>
-
-            <h3>6. Externe Links</h3>
-
-            <p>
-                Die Website enthält externe Links zu Google Maps, TikTok und Instagram. Beim Öffnen gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
-            </p>
-
-            <h3>7. Speicherdauer</h3>
-
-            <p>
-                Personenbezogene Daten werden nur so lange gespeichert, wie es für die Bearbeitung und gesetzliche Aufbewahrungsfristen erforderlich ist.
-            </p>
-
-            <h3>8. Rechte betroffener Personen</h3>
-
-            <p>
-                Betroffene Personen haben insbesondere Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch nach Maßgabe der DSGVO.
-            </p>
-
-            <h3>9. Beschwerderecht</h3>
-
-            <p>
-                Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz<br> Hintere Bleiche 34<br> 55116 Mainz
-            </p>
-
-        </div>
-    </div>
-
-    <script>
-        const navigation =
-            document.getElementById("navigation");
-
-        const menueButton =
-            document.getElementById("menueButton");
-
-        const menueSymbol =
-            document.getElementById("menueSymbol");
-
-        document.getElementById("jahr").textContent =
-            new Date().getFullYear();
-
-        function menueSchliessen() {
-            navigation.classList.remove("offen");
-            menueButton.setAttribute("aria-expanded", "false");
-            menueSymbol.textContent = "☰";
-        }
-
-        menueButton.addEventListener("click", function() {
-            const istOffen =
-                navigation.classList.toggle("offen");
-
-            menueButton.setAttribute(
-                "aria-expanded",
-                String(istOffen)
-            );
-
-            menueSymbol.textContent =
-                istOffen ? "×" : "☰";
-        });
-
-        document
-            .getElementById("logoButton")
-            .addEventListener("click", function() {
-                document
-                    .getElementById("start")
-                    .scrollIntoView({
-                        behavior: "smooth"
-                    });
-
-                menueSchliessen();
-            });
-
-        function popupOeffnen(popupId) {
-            const popup =
-                document.getElementById(popupId);
-
-            if (!popup) {
-                return;
-            }
-
-            popup.classList.add("offen");
-            document.body.classList.add("popup-offen");
-            menueSchliessen();
-        }
-
-        function popupSchliessen(popup) {
-            if (!popup) {
-                return;
-            }
-
-            popup.classList.remove("offen");
-            document.body.classList.remove("popup-offen");
-        }
-
-        document
-            .querySelectorAll("[data-popup]")
-            .forEach(function(button) {
-                button.addEventListener("click", function() {
-                    popupOeffnen(
-                        button.getAttribute("data-popup")
-                    );
-                });
-            });
-
-        document
-            .querySelectorAll(".popup-schliessen")
-            .forEach(function(button) {
-                button.addEventListener("click", function() {
-                    popupSchliessen(
-                        button.closest(".popup-hintergrund")
-                    );
-                });
-            });
-
-        document
-            .querySelectorAll(".popup-hintergrund")
-            .forEach(function(hintergrund) {
-                hintergrund.addEventListener(
-                    "click",
-                    function(event) {
-                        if (event.target === hintergrund) {
-                            popupSchliessen(hintergrund);
-                        }
-                    }
-                );
-            });
-
-        document.addEventListener("keydown", function(event) {
-            if (event.key === "Escape") {
-                const offenesPopup =
-                    document.querySelector(
-                        ".popup-hintergrund.offen"
-                    );
-
-                if (offenesPopup) {
-                    popupSchliessen(offenesPopup);
-                } else {
-                    menueSchliessen();
-                }
-            }
-        });
-
-        function telefonOeffnen() {
-            window.location.href =
-                "tel:" + "+4917640388511";
-        }
-
-        function emailOeffnen() {
-            window.location.href =
-                "mailto:" + "info@sgs-gutachter.de";
-        }
-
-        function standortOeffnen() {
-            const adresse =
-                "Josef-Cornelius-Str. 31, 56070 Koblenz";
-
-            const mapsAdresse =
-                "https:" +
-                "//www.google.com/maps?q=" +
-                encodeURIComponent(adresse);
-
-            window.open(
-                mapsAdresse,
-                "_blank",
-                "noopener,noreferrer"
-            );
-        }
-
-        document
-            .getElementById("telefonButton")
-            .addEventListener("click", telefonOeffnen);
-
-        document
-            .getElementById("emailButton")
-            .addEventListener("click", emailOeffnen);
-
-        document
-            .getElementById("kontaktEmailButton")
-            .addEventListener("click", emailOeffnen);
-
-        document
-            .getElementById("standortButton")
-            .addEventListener("click", standortOeffnen);
-
-        document
-            .getElementById("kontaktStandortButton")
-            .addEventListener("click", standortOeffnen);
-
-        document
-            .getElementById("tiktokButton")
-            .addEventListener("click", function() {
-                const adresse =
-                    "https:" +
-                    "//www.tiktok.com/@sgs.gutachter.koblenz";
-
-                window.open(
-                    adresse,
-                    "_blank",
-                    "noopener,noreferrer"
-                );
-            });
-
-        document
-            .getElementById("instagramButton")
-            .addEventListener("click", function() {
-                const adresse =
-                    "https:" +
-                    "//www.instagram.com/sgs_kfz_gutachter";
-
-                window.open(
-                    adresse,
-                    "_blank",
-                    "noopener,noreferrer"
-                );
-            });
-
-        window.addEventListener("resize", function() {
-            if (window.innerWidth > 980) {
-                menueSchliessen();
-            }
-        });
-    </script>
-
+    <script src="assets/js/main.js" defer></script>
 </body>
-
 </html>

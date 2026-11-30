@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_altes-design/
+
+Sitemap: https://www.sgs-gutachter-koblenz.de/sitemap.xml
